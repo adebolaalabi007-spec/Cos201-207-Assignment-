@@ -1,15 +1,18 @@
 #include <iostream>
 
-int main () {
+using namespace std;
+
+int main() {
     int number;
+    cout << "Enter an integer: ";
+    cin >> number;
 
-    std::cout << "Enter an integer: ";
-    std::cin >> number;
-
+    // Check if the number is divisible by 2
     if (number % 2 == 0) {
-        std::cout << number << " is Even." << std::endl;
+        cout << number << " is an even number." << endl;
     } else {
-        std::cout << number << " is Odd." << std::endl;
+        cout << number << " is an odd number." << endl;
     }
+
     return 0;
 }
